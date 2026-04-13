@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nudi C — ISE Student at VVCE Mysore. Curious student exploring code, AI, and innovation. Portfolio showcasing projects, skills, and achievements." />
+  <meta name="keywords" content="Nudi C, ISE, VVCE, portfolio, AI, Java, Python, web developer, student" />
+  <title>Nudi C | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Bubble Cursor Canvas -->
+  <canvas id="bubbleCanvas"></canvas>
+
+  <!-- Grid Background -->
+  <div class="grid-bg"></div>
+  <div class="noise-overlay"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo">
+        <span class="logo-bracket">[</span>NC<span class="logo-bracket">]</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <a href="resume.pdf" download class="btn-resume" id="btn-resume-nav">
+        <span class="btn-icon">⬇</span> Resume
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#education" class="mobile-link">Education</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#achievements" class="mobile-link">Achievements</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+      <li><a href="resume.pdf" download class="mobile-link resume-mobile">⬇ Download Resume</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        <span>Available for Opportunities</span>
+      </div>
+      <h1 class="hero-name reveal">
+        <span class="name-line">Nudi</span>
+        <span class="name-line accent-glow">C.</span>
+      </h1>
+      <div class="hero-role reveal">
+        <span class="role-prefix">_</span>
+        <span id="typewriter"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-tagline reveal">
+        "Curious student exploring code, AI, and innovation"
+      </p>
+      <div class="hero-location reveal">
+        <span class="loc-icon">📍</span> Mysuru, Karnataka &nbsp;|&nbsp;
+        <span class="loc-icon">🎓</span> 2nd Year B.E., ISE
+      </div>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn-primary" id="hero-projects-btn">
+          <span>View Projects</span>
+          <div class="btn-glow"></div>
+        </a>
+        <a href="#contact" class="btn-secondary" id="hero-contact-btn">Get in Touch</a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="https://github.com/nudi13032006" target="_blank" rel="noopener" class="social-link" id="hero-github" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="http://linkedin.com/in/nudi-c-879711330" target="_blank" rel="noopener" class="social-link" id="hero-linkedin" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:nudic13@gmail.com" class="social-link" id="hero-email" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-ring ring-1"></div>
+      <div class="orbit-ring ring-2"></div>
+      <div class="orbit-ring ring-3"></div>
+      <div class="avatar-container">
+        <div class="avatar-glow"></div>
+        <div class="avatar-inner">
+          <span class="avatar-initials">NC</span>
+          <div class="avatar-scan"></div>
+        </div>
+        <div class="orbit-dot dot-1"></div>
+        <div class="orbit-dot dot-2"></div>
+        <div class="orbit-dot dot-3"></div>
+      </div>
+      <div class="floating-tag tag-1">Java</div>
+      <div class="floating-tag tag-2">Python</div>
+      <div class="floating-tag tag-3">AI/ML</div>
+      <div class="floating-tag tag-4">Firebase</div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 01</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-intro">Hey there! I'm <strong class="neon-text">Nudi C</strong>, a passionate 2nd year B.E. student in Information Science Engineering at <strong class="neon-text">VVCE, Mysore</strong>.</p>
+          <p>I'm fascinated by the intersection of technology and real-world problem solving. From building AI-powered apps to designing intuitive websites, I love turning ideas into digital reality.</p>
+          <p>When I'm not coding, I'm exploring the latest in AI/ML, tinkering with new tools, and leading teams toward impactful solutions. I believe that the best code is the one that makes someone's life better.</p>
+          <div class="about-stats">
+            <div class="stat-card" id="stat-cgpa">
+              <div class="stat-number">8.6</div>
+              <div class="stat-label">CGPA</div>
+            </div>
+            <div class="stat-card" id="stat-projects">
+              <div class="stat-number">2+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-card" id="stat-skills">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">Skills</div>
+            </div>
+            <div class="stat-card" id="stat-hackathons">
+              <div class="stat-number">1</div>
+              <div class="stat-label">Hackathon</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="info-card">
+            <div class="info-card-header">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+              <span class="terminal-title">profile.json</span>
+            </div>
+            <div class="info-card-body">
+              <pre><code id="profile-json">{
+  "name": "Nudi C",
+  "role": "ISE Student",
+  "year": "2nd Year B.E.",
+  "college": "VVCE, Mysore",
+  "location": "Mysuru, Karnataka",
+  "email": "nudic13@gmail.com",
+  "gpa": 8.6,
+  "interests": [
+    "Artificial Intelligence",
+    "Web Development",
+    "Problem Solving",
+    "IoT"
+  ],
+  "status": "open_to_opportunities"
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 02</span>
+        <h2 class="section-title">Education</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal" id="edu-vvce">
+          <div class="timeline-dot">
+            <div class="dot-pulse"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-badge">Currently Pursuing</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">B.E. — Information Science Engineering</h3>
+              <div class="timeline-meta">
+                <span class="meta-item">🏫 VVCE, Mysore</span>
+                <span class="meta-item">📅 2024 – 2028</span>
+              </div>
+              <div class="timeline-gpa">
+                <span class="gpa-label">CGPA</span>
+                <div class="gpa-bar-wrapper">
+                  <div class="gpa-bar" data-width="86"></div>
+                </div>
+                <span class="gpa-value">8.6 / 10</span>
+              </div>
+              <div class="timeline-tags">
+                <span class="tag">Data Structures</span>
+                <span class="tag">DBMS</span>
+                <span class="tag">OS</span>
+                <span class="tag">Networking</span>
+                <span class="tag">AI/ML</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 03</span>
+        <h2 class="section-title">Skills & Arsenal</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal" id="skill-programming">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">💻</span>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Java</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="80" style="--color: #f89820"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">C</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="75" style="--color: #00bfff"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Python</span>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="70" style="--color: #3572A5"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-web">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🌐</span>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">HTML</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="85" style="--color: #e34c26"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">CSS</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="80" style="--color: #264de4"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-db">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🗄️</span>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">SQL</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="75" style="--color: #f7931e"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Firebase</span>
+                <span class="skill-percent">72%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="72" style="--color: #FFA000"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-aiml">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤖</span>
+            <h3>AI / ML</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Machine Learning</span>
+                <span class="skill-percent">60%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="60" style="--color: #00ff9f"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-soft">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🧠</span>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="soft-skills-grid">
+            <div class="soft-badge" id="soft-leadership">
+              <span>👑</span> Leadership
+            </div>
+            <div class="soft-badge" id="soft-communication">
+              <span>💬</span> Communication
+            </div>
+            <div class="soft-badge" id="soft-problem">
+              <span>🧩</span> Problem Solving
+            </div>
+            <div class="soft-badge" id="soft-teamwork">
+              <span>🤝</span> Teamwork
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-tools">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Tools</h3>
+          </div>
+          <div class="tool-badges">
+            <div class="tool-badge" id="tool-vscode">
+              <span class="tool-icon">⚡</span>
+              <span class="tool-name">VS Code</span>
+            </div>
+            <div class="tool-badge" id="tool-android">
+              <span class="tool-icon">📱</span>
+              <span class="tool-name">Android Studio</span>
+            </div>
+            <div class="tool-badge" id="tool-git">
+              <span class="tool-icon">🔀</span>
+              <span class="tool-name">Git / GitHub</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 04</span>
+        <h2 class="section-title">Projects</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" id="project-noscroll">
+          <div class="project-card-inner">
+            <div class="project-glow"></div>
+            <div class="project-header">
+              <div class="project-icon-area">
+                <div class="project-icon">📵</div>
+              </div>
+              <div class="project-category-badge ai-badge">AI</div>
+            </div>
+            <h3 class="project-title">Noscroll</h3>
+            <p class="project-description">
+              An Android app designed to combat doom-scrolling addiction. When activated, it intelligently detects scroll behavior on apps like Instagram — exits the app, locks the phone for 3 seconds, and presents a motivational quote to refocus the user.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-chip">Android App Dev Kit</span>
+              <span class="tech-chip">Java</span>
+              <span class="tech-chip">Accessibility API</span>
+            </div>
+            <div class="project-footer">
+              <div class="project-links">
+                <span class="link-unavailable">🔒 Private Repo</span>
+                <span class="link-unavailable">🚫 No Live Demo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="project-dharmajyothii">
+          <div class="project-card-inner">
+            <div class="project-glow"></div>
+            <div class="project-header">
+              <div class="project-icon-area">
+                <div class="project-icon">⚖️</div>
+              </div>
+              <div class="project-category-badge safety-badge">Safety</div>
+            </div>
+            <h3 class="project-title">Dharmajyothii</h3>
+            <p class="project-description">
+              A legal-tech website that scans court documents and intelligently extracts pros & cons while generating a clean summary — perfect for legal proceedings. Includes an AI chatbot assistant to help users navigate complex legal queries with ease.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-chip">Firebase</span>
+              <span class="tech-chip">HTML/CSS</span>
+              <span class="tech-chip">AI Chatbot</span>
+            </div>
+            <div class="project-footer">
+              <div class="project-links">
+                <span class="link-unavailable">🔒 Private Repo</span>
+                <span class="link-unavailable">🚫 No Live Demo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS ========== -->
+  <section id="achievements" class="section achievements-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 05</span>
+        <h2 class="section-title">Achievements</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="achievements-grid">
+
+        <div class="achievement-card reveal" id="ach-hackathon">
+          <div class="achievement-icon">🏆</div>
+          <div class="achievement-content">
+            <div class="achievement-badge">Hackathon</div>
+            <h3 class="achievement-title">DSU Dev Hack 2025</h3>
+            <p class="achievement-desc">Participated in the prestigious DSU Dev Hack 2025 hackathon, showcasing innovative problem-solving and technical skills under pressure in a competitive environment.</p>
+            <div class="achievement-meta">
+              <span class="meta-tag">🎯 DSU Dev Hack</span>
+              <span class="meta-tag">📅 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="achievement-card reveal" id="ach-leadership">
+          <div class="achievement-icon">👑</div>
+          <div class="achievement-content">
+            <div class="achievement-badge leadership-badge">Leadership</div>
+            <h3 class="achievement-title">Team Leadership</h3>
+            <p class="achievement-desc">Demonstrated strong leadership abilities by leading teams through various academic and project-based challenges, fostering collaboration and driving results.</p>
+            <div class="achievement-meta">
+              <span class="meta-tag">🚀 Initiative</span>
+              <span class="meta-tag">🤝 Collaboration</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="achievement-card reveal" id="ach-cgpa">
+          <div class="achievement-icon">🎓</div>
+          <div class="achievement-content">
+            <div class="achievement-badge academic-badge">Academic</div>
+            <h3 class="achievement-title">8.6 CGPA</h3>
+            <p class="achievement-desc">Maintaining an impressive 8.6 CGPA in Information Science Engineering at VVCE Mysore, reflecting consistent academic excellence and dedication to learning.</p>
+            <div class="achievement-meta">
+              <span class="meta-tag">📊 8.6/10</span>
+              <span class="meta-tag">🏫 VVCE</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 06</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-intro">Have a project idea, collaboration opportunity, or just want to say hello? My inbox is always open. Let's build something amazing together!</p>
+          <div class="contact-links">
+            <a href="mailto:nudic13@gmail.com" class="contact-item" id="contact-email-link">
+              <div class="contact-item-icon">✉️</div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-value">nudic13@gmail.com</div>
+              </div>
+            </a>
+            <a href="http://linkedin.com/in/nudi-c-879711330" target="_blank" rel="noopener" class="contact-item" id="contact-linkedin-link">
+              <div class="contact-item-icon">💼</div>
+              <div>
+                <div class="contact-item-label">LinkedIn</div>
+                <div class="contact-item-value">nudi-c-879711330</div>
+              </div>
+            </a>
+            <a href="https://github.com/nudi13032006" target="_blank" rel="noopener" class="contact-item" id="contact-github-link">
+              <div class="contact-item-icon">🐙</div>
+              <div>
+                <div class="contact-item-label">GitHub</div>
+                <div class="contact-item-value">@nudi13032006</div>
+              </div>
+            </a>
+            <div class="contact-item" id="contact-location-item">
+              <div class="contact-item-icon">📍</div>
+              <div>
+                <div class="contact-item-label">Location</div>
+                <div class="contact-item-value">Mysuru, Karnataka, India</div>
+              </div>
+            </div>
+          </div>
+          <a href="resume.pdf" download class="btn-primary download-btn" id="contact-resume-btn">
+            <span>⬇ Download Resume</span>
+            <div class="btn-glow"></div>
+          </a>
+        </div>
+
+        <div class="contact-form-wrapper reveal">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Your name..." autocomplete="name" required />
+              <div class="input-glow"></div>
+            </div>
+            <div class="form-group">
+              <label for="contact-email-input">Email</label>
+              <input type="email" id="contact-email-input" name="email" placeholder="your@email.com" autocomplete="email" required />
+              <div class="input-glow"></div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="What's this about?" required />
+              <div class="input-glow"></div>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
+              <div class="input-glow"></div>
+            </div>
+            <button type="submit" class="btn-primary form-submit" id="form-submit-btn">
+              <span id="submit-text">Send Message 🚀</span>
+              <div class="btn-glow"></div>
+            </button>
+            <div class="form-success" id="form-success">
+              <span>✅ Message sent! I'll get back to you soon.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-bracket">[</span>NC<span class="logo-bracket">]</span>
+      </div>
+      <p class="footer-tagline">Built with 💜 by Nudi C · Mysuru, Karnataka</p>
+      <div class="footer-links">
+        <a href="https://github.com/nudi13032006" target="_blank" rel="noopener" id="footer-github">GitHub</a>
+        <a href="http://linkedin.com/in/nudi-c-879711330" target="_blank" rel="noopener" id="footer-linkedin">LinkedIn</a>
+        <a href="mailto:nudic13@gmail.com" id="footer-email">Email</a>
+      </div>
+      <p class="footer-copy">© 2025 Nudi C. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
